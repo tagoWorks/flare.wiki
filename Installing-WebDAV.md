@@ -13,7 +13,7 @@ View the YouTube video used [here](https://www.youtube.com/watch?v=BqK_2dNxwbk)
 ## Install Apache Web Server
 1. Install Apache using the following command:
    ```shell
-   sudo apt install apache2
+   sudo apt install apache2 -y
    ```
 2. Verify that Apache is installed by opening a web browser and entering your server's IP address. If you see the Apache default page, Apache is successfully installed.
 
@@ -25,17 +25,17 @@ View the YouTube video used [here](https://www.youtube.com/watch?v=BqK_2dNxwbk)
    ```
 2. Restart Apache to apply the changes:
    ```shell
-   sudo systemctl restart apache2
+   sudo systemctl restart apache2.service
    ```
 
 ## Create a Data Storage Folder
 1. Create a folder to store the data. For example, we will create a folder named 'accs':
    ```shell
-   sudo mkdir /var/www/html/accs
+   sudo mkdir /var/www/accs
    ```
 2. Set the ownership of the webdav folder to the Apache user (www-data):
    ```shell
-   sudo chown -R www-data:www-data /var/www/html/accs
+   sudo chown www-data:www-data /var/www/accs
    ```
 3. Ensure that the 'accs' directory has the correct permissions for uploading and downloading files.
 
@@ -44,10 +44,10 @@ View the YouTube video used [here](https://www.youtube.com/watch?v=BqK_2dNxwbk)
    ```shell
    sudo nano /etc/apache2/sites-available/000-default.conf
    ```
-2. Inside the `<VirtualHost>` block, add the following configuration for the webdav directory:
+2. Inside the `<VirtualHost>` block, add the following configuration for the webserver 'accs' directory:
    ```
    Alias /accs /var/www/accs
-   <Directory /var/www/webdav>
+   <Directory /var/www/accs>
       DAV On
    </Directory>
    ```
