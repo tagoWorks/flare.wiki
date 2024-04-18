@@ -8,7 +8,7 @@
    sudo apt update
    ```
 2. Install the necessary packages to allow apt to use a repository over HTTPS:
-  ```shell
+   ```shell
    sudo apt install -y apt-transport-https ca-certificates curl software-properties-common
    ```
 ## Download and Install Docker
