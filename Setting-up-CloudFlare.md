@@ -29,7 +29,7 @@
 # **Setting Up Cloudflare Tunneling for AKoDFlare**
 
 ## Prepare Domain & Server
-1. Using AKoDFlare currently **requires you to have an active domain name** from a registrar like [Google Domains](https://domains.google), or [Namecheap](https://namecheap.com). If you have not done this yet, read [this page](https://github.com/tagoWorks/akod-flare/wiki/Getting-a-Domain)
+1. Using AKoDFlare currently **requires you to have an active domain name** from a registrar like [SquareUp](https://squareup.com/us/en/online-store/domains), or [Namecheap](https://namecheap.com). If you have not done this yet, read [this page](https://github.com/tagoWorks/akod-flare/wiki/Getting-a-Domain)
 2. Have your Ubuntu/Linux server online and ready to install Cloudflare Tunnel.
 
 ## Set up Domain Name and Cloudflare Account
