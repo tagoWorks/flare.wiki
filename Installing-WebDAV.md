@@ -13,7 +13,7 @@ View the YouTube video used [here](https://www.youtube.com/watch?v=BqK_2dNxwbk)
 ## Install Apache Web Server
 1. Install Apache using the following command:
    ```shell
-   Install Apache using the following command:
+   sudo apt install apache2
    ```
 2. Verify that Apache is installed by opening a web browser and entering your server's IP address. If you see the Apache default page, Apache is successfully installed.
 
