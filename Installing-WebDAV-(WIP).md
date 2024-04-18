@@ -27,3 +27,37 @@ View the YouTube video used [here](https://www.youtube.com/watch?v=BqK_2dNxwbk)
    ```shell
    sudo systemctl restart apache2
    ```
+
+## Create a Data Storage Folder
+1. Create a folder to store the data. For example, we will create a folder named 'accs':
+   ```shell
+   sudo mkdir /var/www/html/accs
+   ```
+2. Set the ownership of the webdav folder to the Apache user (www-data):
+   ```shell
+   sudo chown -R www-data:www-data /var/www/html/accs
+   ```
+3. Ensure that the 'accs' directory has the correct permissions for uploading and downloading files.
+
+## Configure Apache for WebDAV
+1. Edit the Apache configuration file for the default site:
+   ```shell
+   sudo nano /etc/apache2/sites-available/000-default.conf
+   ```
+2. Inside the `<VirtualHost>` block, add the following configuration for the webdav directory:
+   ```
+   Alias /accs /var/www/accs
+   <Directory /var/www/webdav>
+      DAV On
+   </Directory>
+   ```
+3. Save the changes
+
+4. Restart Apache to apply the changes to the webserver:
+   ```shell
+   sudo systemctl restart apache2
+   ```
+## Access Your Webserver
+1. Open a web browser and enter your server's IP address followed by /accs. (For example, http://10.11.32.121/accs).
+
+2. [Set up CloudFlare](https://github.com/tagoWorks/akod-flare/wiki/Setting-up-CloudFlare) for IP protection
