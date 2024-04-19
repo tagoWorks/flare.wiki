@@ -1,5 +1,8 @@
+# How to implement AKoDAuth into your code to use with Flare
 
-# Create a Discord Bot
+> AKoDAuth provides simple functions. You can use the validate function, passing in your email and key variables. AKoDAuth handles all the decryption and checking behind the scenes, allowing you to focus on your main code. For example, you can use akodauth.isValid(username, password) to quickly login as long as you have the activation key file set somewhere else, without worrying about additional validation process.
+
+## Create a Discord Bot
 1. Go to the Discord Developer Portal at https://discord.com/developers/applications and click on "New Application." Enter a name for your application and click "Create."
 
 2. In your application's settings, navigate to the "Bot" tab and click on "Add Bot." Confirm the creation of the bot.
@@ -22,7 +25,7 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
 * /remove ACCOUNT-NAME
 * /keyadd KEY
 
-# Prepare Flare
+## Prepare Flare
 1. Create a new folder & clone the repo
    ```sh
    git clone https://github.com/tagoworks/flare
@@ -60,7 +63,7 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
    * Remember to make a new line for each new activation key
 8. Modify the blacklist.txt file to add any additional blocked usernames, like your username or other developers.
 
-# Implement AKoDAuth into your code
+## Implement AKoDAuth into your code
 For now AKoDAuth can only be used for Python scripts. If you want to contribute and attempt to expand please feel free.
 This code is for your program that you will be distributing.
 
