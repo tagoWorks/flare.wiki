@@ -1,6 +1,6 @@
 # **How to Install and Setup WebDAV on Ubuntu for Data Sharing Website**
 
-> WebDAV (Web Distributed Authoring and Versioning) is an extension of the HTTP protocol that allows users to collaborate and manage files on a remote server. In this guide, you will learn how to install and set up WebDAV on an Ubuntu operating system to create a data sharing website in order to use AKoD, instead of using GitHub and Netlify.
+> WebDAV (Web Distributed Authoring and Versioning) is an extension of the HTTP protocol that allows users to collaborate and manage files on a remote server. In this guide, you will learn how to install and set up WebDAV on an Ubuntu operating system to create a data sharing website in order to use Flare, instead of using GitHub and Netlify.
 
 ## Update and Upgrade Ubuntu
 1. Open the terminal.
@@ -62,4 +62,4 @@
 ## Access Your Webserver
 1. Open a web browser and enter your server's IP address followed by /accs. (For example, http://10.11.32.121/accs).
 
-2. Now you need to [set up CloudFlare](https://github.com/tagoWorks/akod-flare/wiki/Setting-up-CloudFlare) for server IP protection
+2. Now you need to [set up CloudFlare](https://github.com/tagoWorks/flare/wiki/Setting-up-CloudFlare) for server IP protection
