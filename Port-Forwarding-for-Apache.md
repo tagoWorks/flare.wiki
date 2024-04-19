@@ -22,6 +22,6 @@
 7. Save the changes.
 
 ### Test Port Forwarding
-Now verify that the port forwarding rule has been applied correctly.
-
 You can use online tools like "CanYouSeeMe.org" to check if port 80 is open and accessible from the internet.
+
+Now you need to [set up CloudFlare](https://github.com/tagoWorks/flare/wiki/Setting-up-CloudFlare) for server IP protection
