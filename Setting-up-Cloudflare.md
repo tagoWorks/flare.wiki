@@ -30,23 +30,28 @@
 
 ## Prepare Domain & Server
 1. Using AKoDFlare currently **requires you to have an active domain name** from a registrar like [SquareUp](https://squareup.com/us/en/online-store/domains), or [Namecheap](https://namecheap.com). If you have not done this yet, read [this page](https://github.com/tagoWorks/akod-flare/wiki/Getting-a-Domain)
-2. Have your Ubuntu/Linux server online and ready to install Cloudflare Tunnel.
+2. Have your Ubuntu/Linux server online and ready to install Cloudflare Tunnel
 
 ## Set up Domain Name and Cloudflare Account
-1. Create a free account on [Cloudflare](https://cloudflare.com) and add your domain, Cloudflare will guide you through this process.
+1. Create a free account on [Cloudflare](https://cloudflare.com) and add your domain, Cloudflare will guide you through this process
 2. Wait for DNS propagation (Can take up to 24 hours sometimes)
 
 ## Create Cloudflare Tunnel
-1. Navigate to the Cloudflare dashboard and access the Zero Trust section.
-2. Select "Networks" and then "Tunnels", then complete the setup process.
-3. Name your team and choose the free plan.
-4. Proceed through the setup steps, including validating your email address and configuring payment information (the plan is free, payment is for verification).
-5. Create your first tunnel, then select the Docker installation
-6. Copy the provided code and execute it on your Ubuntu/Linux server. (add a -d after run for it to run in the background)
+1. Navigate to the Cloudflare dashboard and access the Zero Trust section
+2. Select "Networks" and then "Tunnels"
+3. Click "Add a tunnel" and choose Cloudflared
+4. Name your tunnel and choose the free plan
+5. Proceed through the setup steps, including validating your email address and configuring payment information (the plan is free, payment is for verification)
+6. Select the Docker installation
+7. Copy the provided code and execute it (with sudo) on your Ubuntu/Linux server (EXAMPLE):
+   ```shell
+   sudo docker run -d cloudflare/cloudflared:latest tunnel --no-autoupdate run --token blahblahblah
+   ```
+8. Now you can scroll down and you should see a connector. You successfully tunneled your server through Cloudflare!
 
 # Route Service through the Tunnel
-1. After the tunnel is set up, navigate to the tunnel, and configure it
-2. Specify the subdomain, service type (usually HTTP), and server IP address of the WebDAV Ubuntu/Linux server. If you do not know your server IP address, open the terminal and run the following command:
-   ```shell
-   ip a
-   ```
+1. After the tunnel is set up, click on next
+2. Specify the subdomain, and choose your domain
+3. Select HTTP type and url will be the IP address of the WebDAV Ubuntu/Linux server and port (it should look like `HTTP://192.168.443.123:80`).
+4. Save the hostname
+5. Now it's time to finally [setup AKoD Flare on your Ubuntu/Linux server](https://github.com/tagoWorks/akod-flare/wiki/Preparing-AKoDFlare)!
