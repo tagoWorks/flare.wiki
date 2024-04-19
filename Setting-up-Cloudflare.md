@@ -30,7 +30,8 @@
 
 ## Prepare Domain & Server
 1. Using Flare currently **requires you to have an active domain name** from a registrar like [SquareUp](https://squareup.com/us/en/online-store/domains), or [Namecheap](https://namecheap.com). If you have not done this yet, read [this page](https://github.com/tagoWorks/flare/wiki/Getting-a-Domain)
-2. Have your Ubuntu/Linux server online and ready to install Cloudflare Tunnel
+2. Make sure your nameservers are pointed to Cloudflare.
+3. Have your Ubuntu/Linux server online and ready to install Cloudflare Tunnel
 
 ## Set up Domain Name and Cloudflare Account
 1. Create a free account on [Cloudflare](https://cloudflare.com) and add your domain, Cloudflare will guide you through this process
