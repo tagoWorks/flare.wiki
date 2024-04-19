@@ -48,7 +48,10 @@ View the YouTube video used [here](https://www.youtube.com/watch?v=BqK_2dNxwbk)
    ```
    Alias /accs /var/www/accs
    <Directory /var/www/accs>
-      DAV On
+       DAV On
+       <LimitExcept POST>
+           deny from all
+       </LimitExcept>
    </Directory>
    ```
 3. Save the changes
