@@ -1,5 +1,4 @@
 # **How to Install and Setup WebDAV on Ubuntu for Data Sharing Website**
-View the YouTube video used [here](https://www.youtube.com/watch?v=BqK_2dNxwbk)
 
 > WebDAV (Web Distributed Authoring and Versioning) is an extension of the HTTP protocol that allows users to collaborate and manage files on a remote server. In this guide, you will learn how to install and set up WebDAV on an Ubuntu operating system to create a data sharing website in order to use AKoD, instead of using GitHub and Netlify.
 
