@@ -26,24 +26,27 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
 * /keyadd KEY
 
 ## Prepare Flare
-1. Create a new folder & clone the repo
+1. Clone the repo:
    ```sh
    git clone https://github.com/tagoworks/flare
    ```
    
-2. Open the new `flare` folder
-   
+2. cd into the folder:
+   ```sh
+   cd flare
+   ```   
+
 3. Download required python modules:
-   ```shell
+   ```sh
    pip install -r requirements.txt
    ```
 
 4. Download the required node modules:
-   ```shell
+   ```sh
    npm install
    ```
    
-5. Open the `config.json` file with notepad or another text editor, and input all the values
+5. Open the `config.json` file with sudo nano, and input all the values
    * token: Your discord bot token
    * ownerID: The owner's user ID (will be allowed to add custom keys, remove cooldowns, and delete validated accounts)
    * guildID: The server ID which the bot will be in (for permission sets)
@@ -52,22 +55,25 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
    * webdavDir: Local WebDAV path, by default it should be `/var/www/accs/`
    * webdavLink: Your public WebDAV, Cloudflared tunneled link.
 
-6. Open the `assets` directory and in terminal run the python file in sudo in order to generate your `identifiers.txt` file and clone the repo
+6. CD into the `assets` directory and in run the python file in sudo in order to generate your `identifiers.txt` file and clone the repo
    * These keys are backed up in your Document folder as they should not ever be regenerated, if you publish your projects and use this key and later on change it you will not be able to validate any keys.
    * Check your webserver link and make sure Flare is reading and writing properly! You should see text reading "Your Auth Server Is Up!"
    ```shell
    sudo python watcher.py
    ```
-
-7. Input your custom keys in the `validkeys.txt` file
+7. View and save your keys somewhere:
+   ```sh
+   sudo nano identifiers.txt
+   ```
+8. Input your custom keys in the `validkeys.txt` file
    * Remember to make a new line for each new activation key
-8. Modify the blacklist.txt file to add any additional blocked usernames, like your username or other developers.
+9. Modify the `blacklist.txt` file to add any additional blocked usernames, like your username or other developers.
 
 ## Implement AKoDAuth into your code
 For now AKoDAuth can only be used for Python scripts. If you want to contribute and attempt to expand please feel free.
 This code is for your program that you will be distributing.
 
-1. Download the [Activating Keys Auth Package](https://github.com/t-a-g-o/akodauth)
+1. Download the [Activating Keys Auth Package](https://github.com/t-a-g-o/akodauth):
    ```sh
    pip install AKoDAuth
    ```
@@ -84,13 +90,11 @@ This code is for your program that you will be distributing.
    ```py
    auth.service('webdav')
    ```
-
-5. **OPTIONAL** If you've changed the WebDAV location from the default 'accs', you must specify that in order for AKoDAuth to work with NO slashes:
+5. **OPTIONAL** If you've changed the WebDAV location from the default 'accs', you must specify that in order for AKoDAuth to work with NO slashes
    ```py
    auth.customWebDAVLocation('customlocationhere')
    ```
-
-6. Code a way for the user to input their username and key
+6. Have a way for the user to input their username and key
    *username and password can be anything*
    ```py
    auth.setActivationKey('ABCD-1234-ABCD-1234')
