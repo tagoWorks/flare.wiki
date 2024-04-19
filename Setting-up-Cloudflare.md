@@ -46,4 +46,7 @@
 
 # Route Service through the Tunnel
 1. After the tunnel is set up, navigate to the tunnel, and configure it
-2. Specify the subdomain, service type (usually HTTP), and internal IP address of the WebDAV Ubuntu/Linux server. (like 192.168.0.123:80)
+2. Specify the subdomain, service type (usually HTTP), and server IP address of the WebDAV Ubuntu/Linux server. If you do not know your server IP address, open the terminal and run the following command:
+   ```shell
+   ip a
+   ```
