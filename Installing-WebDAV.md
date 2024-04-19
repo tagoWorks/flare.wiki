@@ -57,9 +57,9 @@
 
 4. Restart Apache to apply the changes to the webserver:
    ```shell
-   sudo systemctl restart apache2
+   sudo systemctl restart apache2.service
    ```
 ## Access Your Webserver
 1. Open a web browser and enter your server's IP address followed by /accs. (For example, http://10.11.32.121/accs).
 
-2. [Set up CloudFlare](https://github.com/tagoWorks/akod-flare/wiki/Setting-up-CloudFlare) for IP protection
+2. Now you need to [set up CloudFlare](https://github.com/tagoWorks/akod-flare/wiki/Setting-up-CloudFlare) for server IP protection
