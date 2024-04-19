@@ -71,3 +71,5 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
 9. Modify the `blacklist.txt` file to add any additional blocked usernames, like your username or other developers.
 
 10. Check your webserver IP in a browser to make sure Flare is properly reading and writing to it
+
+11. Finally, you need to [implement AKoDAuth into your code](https://github.com/tagoWorks/flare/wiki/Setting-up-AKoDAuth-with-Flare) and test out your license server!
