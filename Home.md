@@ -1,7 +1,7 @@
-Activating Keys on Discord (AKoD) Flare Version provides functionality for securely storing and retrieving license information using AES encryption. This wiki page provides an overview of AKoD and how to use it in your projects.
+Activating Keys on Discord (AKoD) Flare Version provides functionality for securely storing and retrieving license information using AES encryption. This wiki page provides an overview of Flare and how to use it in your projects. It is mostly similar to the original AKoD, other than changes to support Ubuntu and Apache
 
 # Difference between AKoD and Flare
-AKoD Flare is a slightly modified version of AKoD, changing the storage servers from GitHub & Netlify, to your own Ubuntu/Linux server! No need to store files on GitHub, or wait 20 seconds for Netlify to build the site every time, on your Ubuntu server Apache applies the changes instantly and with this wiki you can get set up in no time! The only downside is **you must own a registered domain**, in order to tunnel your server through Cloudflare for security. Get started by [getting your own domain](https://github.com/tagoWorks/akod-flare/wiki/Getting-a-Domain) or if you already have a domain boot up your Ubuntu server and [get started with installing WebDAV](https://github.com/tagoWorks/akod-flare/wiki/Installing-WebDAV)
+AKoD Flare is a slightly modified version of AKoD, changing the storage servers from GitHub & Netlify, to your own Ubuntu/Linux server! No need to store files on GitHub, or wait 20 seconds for Netlify to build the site every time, on your Ubuntu server Apache applies the changes instantly and with this wiki you can get set up in no time! The only downside is **you must own a registered domain**, in order to tunnel your server through Cloudflare for security. Get started by [getting your own domain](https://github.com/tagoWorks/flare/wiki/Getting-a-Domain) or if you already have a domain boot up your Ubuntu server and [get started with installing WebDAV](https://github.com/tagoWorks/flare/wiki/Installing-WebDAV)
 
 ## Encrypter
 The encrypter component is responsible for encrypting license data and managing repositories for storing encrypted data. It uses AES encryption to securely encrypt license files and stores them in a Git repository.
@@ -24,7 +24,7 @@ The decrypter component is responsible for decrypting license data and validatin
 * isValid(login, password): Validates a user login and password against the license validation server.
 
 ## Discord Bot Integration
-The AKoD system includes a Discord bot that provides functionality for activating license keys using the /validate command in Discord. The bot integrates with GitHub and Netlify to manage license data and validate activation keys.
+Flare includes a Discord bot that provides functionality for activating license keys using the /validate command in Discord. The bot integrates with GitHub and Netlify to manage license data and validate activation keys.
 
 ### Commands
 * /validate [key] [username] [password]: Activates a license key and creates an account with the username and password.
