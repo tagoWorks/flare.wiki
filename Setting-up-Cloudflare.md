@@ -26,10 +26,10 @@
    sudo apt install -y docker-ce
    ```
 
-# **Setting Up Cloudflare Tunneling for AKoDFlare**
+# **Setting Up Cloudflare Tunneling for Flare**
 
 ## Prepare Domain & Server
-1. Using AKoDFlare currently **requires you to have an active domain name** from a registrar like [SquareUp](https://squareup.com/us/en/online-store/domains), or [Namecheap](https://namecheap.com). If you have not done this yet, read [this page](https://github.com/tagoWorks/akod-flare/wiki/Getting-a-Domain)
+1. Using Flare currently **requires you to have an active domain name** from a registrar like [SquareUp](https://squareup.com/us/en/online-store/domains), or [Namecheap](https://namecheap.com). If you have not done this yet, read [this page](https://github.com/tagoWorks/flare/wiki/Getting-a-Domain)
 2. Have your Ubuntu/Linux server online and ready to install Cloudflare Tunnel
 
 ## Set up Domain Name and Cloudflare Account
@@ -54,4 +54,4 @@
 2. Specify the subdomain, and choose your domain
 3. Select HTTP type and url will be the IP address of the WebDAV Ubuntu/Linux server and port (it should look like `HTTP://192.168.443.123:80`).
 4. Save the hostname
-5. Now it's time to finally [setup AKoD Flare on your Ubuntu/Linux server](https://github.com/tagoWorks/akod-flare/wiki/Preparing-AKoDFlare)!
+5. Now it's time to finally [setup Flare on your Ubuntu/Linux server](https://github.com/tagoWorks/flare/wiki/Preparing-AKoDAuth-on-Flare)!
