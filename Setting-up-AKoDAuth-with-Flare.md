@@ -25,13 +25,14 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
 * /remove ACCOUNT-NAME
 * /keyadd KEY
 
-## Prepare Flare
+## Prepare Flare on Ubuntu/Linux
+
 1. Clone the repo:
    ```sh
    git clone https://github.com/tagoworks/flare
    ```
    
-2. cd into the folder:
+2. CD into the folder:
    ```sh
    cd flare
    ```   
@@ -67,7 +68,10 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
    ```
 8. Input your custom keys in the `validkeys.txt` file
    * Remember to make a new line for each new activation key
+
 9. Modify the `blacklist.txt` file to add any additional blocked usernames, like your username or other developers.
+
+10. Check your webserver IP in a browser to make sure Flare is properly reading and writing to it
 
 ## Implement AKoDAuth into your code
 For now AKoDAuth can only be used for Python scripts. If you want to contribute and attempt to expand please feel free.
