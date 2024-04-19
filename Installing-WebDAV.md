@@ -60,6 +60,6 @@
    sudo systemctl restart apache2.service
    ```
 ## Access Your Webserver
-1. Open a web browser and enter your server's IP address followed by /accs. (For example, http://10.11.32.121/accs).
-
-2. Now you need to [set up CloudFlare](https://github.com/tagoWorks/flare/wiki/Setting-up-CloudFlare) for server IP protection
+1. Open a web browser and enter your server's IP address followed by /accs. (For example, http://10.11.32.121/).
+  * You should see "Your Auth Server Is Up!"
+2. Port [forward the port 80](https://github.com/tagoworks/flare/wiki/Port-Forwarding-for-Apache) to publicly access your Apache webserver
