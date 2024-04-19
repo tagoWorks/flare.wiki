@@ -24,4 +24,4 @@
 ### Test Port Forwarding
 You can use online tools like "CanYouSeeMe.org" to check if port 80 is open and accessible from the internet.
 
-Now you need to [set up CloudFlare](https://github.com/tagoWorks/flare/wiki/Setting-up-CloudFlare) for server IP protection
+Now you need to [set up Cloudflare](https://github.com/tagoWorks/flare/wiki/Setting-up-CloudFlare) for server IP protection
