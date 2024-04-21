@@ -2,7 +2,7 @@
 
 > Your HWID (Hardware ID) is a unique identifier generated from specific hardware components of your computer system, such as the motherboard, hard drive, CPU, etc. Node locking is a licensing mechanism where software ties its license to a specific HWID or set of hardware identifiers. This ensures that the software can only be used on authorized systems with matching hardware identifiers, meaning it will only be **locked to one computer**.
 
-## Adding HWID Locking
+## Adding HWID Locking to Client Side Code
 
 ### Create a gethwid method like below
    ```py
