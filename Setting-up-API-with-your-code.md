@@ -10,8 +10,8 @@ This code is for your program that you will be distributing.
    ```py
    private_key = "private key from identifiers.txt"
    publicserverkey = "public key from identifiers.txt"
-   requests.post('http://api.yourdomain.com/privatekey', data={'privatekey': private_key})
-   requests.post('http://api.yourdomain.com/publickey', data={'link': publicserverkey})
+   requests.post('https://api.yourdomain.com/privatekey', data={'privatekey': private_key})
+   requests.post('https://api.yourdomain.com/publickey', data={'link': publicserverkey})
    ```
 2. Create a way to input activation key, username, and login
    ```py
@@ -20,8 +20,8 @@ This code is for your program that you will be distributing.
    password = input("Enter password: ")
 3. Creata a post request to your API to check for the account credentials
    ```py
-   requests.post('http://yourusername.pythonanywhere.com/setactivationkey', data={'key': activationkey})
-   response = requests.post('http://api.yourdomain.com/validate', data={'username': username, 'password': password})
+   requests.post('https://api.yourdomain.com/setactivationkey', data={'key': activationkey})
+   response = requests.post('https://api.yourdomain.com/validate', data={'username': username, 'password': password})
    ```
 4. If the response is "VALID", start your code!
    ```py
