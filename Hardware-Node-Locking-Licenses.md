@@ -6,6 +6,7 @@
 
 ### Create a gethwid method like below
    ```py
+   import subprocess, uuid
    def gethwid():
        mac = subprocess.check_output(['ipconfig', '/all']).decode().split('\n')
        mac = [line for line in mac if 'Physical Address' in line][0].split(':')[-1].strip()
@@ -19,4 +20,21 @@
    response = requests.post('https://api.yourdomain.com/validate-v2', data={'username': login, 'password': password, 'type': 'HWID', 'uniqueidentifier': gethwid()})
    ```
 
-This will still return `VALID` or `INVALID` for you to use in your code, but it also adds `USED_ON_OTHER_DEVICE` to indicate when a key has been activated on a different machine ID.
+## Adding IP Address Locking to Client Side Code
+
+### Create a getip method like below
+   ```py
+   import requests
+   def getip():
+       response = requests.get('https://api.ipify.org?format=json')
+       if response.status_code == 200:
+          ip_address = response.json()['ip']
+          return ip_address
+   ```
+
+### Change your validate request post to use V2
+   ```py
+   response = requests.post('https://api.yourdomain.com/validate-v2', data={'username': login, 'password': password, 'type': 'IP', 'uniqueidentifier': getip()})
+   ```
+
+These will still return `VALID` or `INVALID` for you to use in your code, but it also adds `USED_ON_OTHER_DEVICE` or `USED_AT_DIFF_IP` to indicate when a key has been activated on a different machine ID or IP.
