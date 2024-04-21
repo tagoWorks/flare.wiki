@@ -1,6 +1,6 @@
 # How to implement AKoDAuth API into your code
 
-> AKoDAuth provides simple functions. You can use the validate function, passing in your email and key variables. AKoDAuth handles all the decryption and checking behind the scenes, allowing you to focus on your main code. 
+> The AKoDAuth Flask API is a tool for secure user authentication and access control. With customizable database settings, it gives flexibility in deployment across various platforms. Through encryption and decryption functionalities, it securely manages activation keys, private keys, and public keys. The API includes node locking capabilities, restricting access to authorized devices. By cross-referencing hardware IDs, it ensures that user accounts are not used on different devices.
 
 ## Implement AKoDAuth into your code
 For now AKoDAuth can only be used for Python scripts. If you want to contribute and attempt to expand please feel free.
@@ -18,7 +18,7 @@ This code is for your program that you will be distributing.
    activationkey = input ("Enter activation key: ")
    username = input("Enter username: ")
    password = input("Enter password: ")
-3. Creata a post request to your API to check for the account credentials
+3. Create a post request to your API to check for the account credentials ([HWID/Node Locking](https://github.com/tagoWorks/flare/wiki/Hardware-Node-Locking-Licenses))
    ```py
    requests.post('https://api.yourdomain.com/setactivationkey', data={'key': activationkey})
    response = requests.post('https://api.yourdomain.com/validate', data={'username': username, 'password': password})
