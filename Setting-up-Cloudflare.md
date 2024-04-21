@@ -56,10 +56,11 @@
    ```shell
    docker run -d cloudflare/cloudflared:latest tunnel --no-autoupdate run --token blahblahblah
    ```
+
 10. Now you can run the shell command whenever you need to!
-   ```shell
-   sudo shell run.sh
-   ```
+    ```shell
+    sudo shell run.sh
+    ```
 
 # Route Service through the Tunnel
 1. After the tunnel is set up, click on next
