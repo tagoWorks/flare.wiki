@@ -19,4 +19,4 @@
    response = requests.post('https://api.yourdomain.com/validate-v2', data={'username': login, 'password': password, 'type': 'HWID', 'uniqueidentifier': gethwid()})
    ```
 
-This will still return `VALID` or `INVALID` for you to use in your code, but it also adds `USED` to indicate when a key has been activated on a different machine ID.
+This will still return `VALID` or `INVALID` for you to use in your code, but it also adds `USED_ON_OTHER_DEVICE` to indicate when a key has been activated on a different machine ID.
