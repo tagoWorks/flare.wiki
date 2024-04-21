@@ -10,7 +10,7 @@
    ```shell
    source /env/bin/activate
    ```
-3. Install the necessary modules
+3. Install the necessary modules if they aren't already included
    ```shell
    sudo pip install -r requirements.txt
    ```
