@@ -1,8 +1,8 @@
-# **How to port forward 80 for Flare**
+# **How to port forward for Flare**
 
-> Port forwarding is a technique used to allow external devices to access services hosted on a private network. If you're running an Apache server on your network and want to make it accessible from the internet, you'll need to set up port forwarding for port 80, which is the default port for HTTP traffic. This guide will walk you through the steps required to configure port forwarding for port 80 on your network router, allowing incoming HTTP requests to reach your Apache server.
+> Port forwarding is a technique used to allow external devices to access services hosted on a private network. If you're running an Apache server on your network and want to make it accessible from the internet, you'll need to set up port forwarding for port 80 and 5000, which is the default port for HTTP traffic, and the flask API. This guide will walk you through the steps required to configure port forwarding for port 80 and 5000 on your network router, allowing incoming HTTP requests to reach your Apache server.
 
-## Port Forwarding Port 80
+## Port Forwarding
 
 ### Access Router Configuration
 1. Open a web browser on a device connected to your network.
@@ -12,13 +12,23 @@
 1. Enter the router's username and password when prompted. If you haven't changed these, the default credentials are often admin for both username and password.
 2. Once logged in, navigate to the port forwarding section of your router's settings. This is usually located under the "Advanced" or "Security" tab.
 
-### Add Port Forwarding Rule
+### Add Port Forwarding Rules
+#### Port 80
 1. Look for an option to add a new port forwarding rule or virtual server.
-2. Enter a name for the rule, such as "Apache Server."
+2. Enter a name for the rule, such as "Apache Server"
 3. Specify the protocol as "TCP."
 4. Set the external port range to 80 (HTTP uses TCP port 80 by default).
-5. Enter the internal IP address of your Apache server. This should be a static IP assigned to the server within your local network.
+5. Enter the internal IP address of your Ubuntu/Linux.
 6. Set the internal port to 80.
+7. Save the changes.
+
+#### Port 5000
+1. Look for an option to add a new port forwarding rule or virtual server.
+2. Enter a name for the rule, such as "API"
+3. Specify the protocol as "TCP."
+4. Set the external port range to 5000 (HTTP uses TCP port 80 by default).
+5. Enter the internal IP address of your Ubuntu/Linux.
+6. Set the internal port to 5000.
 7. Save the changes.
 
 ### Test Port Forwarding
