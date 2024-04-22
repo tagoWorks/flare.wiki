@@ -22,7 +22,7 @@
 2. CD into the Flare directory
 3. Run the main.js file using node
    ```shell
-   node .
+   sudo node .
    ```
 
 ### Key/Account Watcher
