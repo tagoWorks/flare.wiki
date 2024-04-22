@@ -56,8 +56,7 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
    * webdavLink: Your public WebDAV, Cloudflared tunneled link.
 
 6. CD into the `assets` directory and in run the python file in sudo in order to generate your `identifiers.txt` file and clone the repo
-   * These keys are backed up in your Document folder as they should not ever be regenerated, if you publish your projects and use this key and later on change it you will not be able to validate any keys.
-   * Check your webserver link and make sure Flare is reading and writing properly! You should see text reading "Your Auth Server Is Up!"
+   * These keys are backed up as they should not ever be regenerated, if you publish your projects and use this key and later on change it you will not be able to validate any keys.
    ```shell
    sudo python watcher.py
    ```
@@ -67,9 +66,12 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
    ```
 8. Input your custom keys in the `validkeys.txt` file
    * Remember to make a new line for each new activation key
+   * If your using ValidateV2 and are adding HWID or IP locks, add a colon followed by the lock type
+     ```txt
+     ABCD-1234-ABCD-1234:HWID
+     ABCD-1234-ABCD-1234:IP
+     ```
 
 9. Modify the `blacklist.txt` file to add any additional blocked usernames, like your username or other developers.
 
-10. Check your webserver IP in a browser to make sure Flare is properly reading and writing to it
-
-11. Now create your [Flask API for Flare](https://github.com/tagoWorks/flare/wiki/Creating-an-API-Checkpoint)!
+10. Now create your [Flask API for Flare](https://github.com/tagoWorks/flare/wiki/Creating-an-API-Checkpoint)!
