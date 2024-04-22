@@ -25,10 +25,12 @@
 7. Select HTTP type and the internal server IP for your Ubuntu/Linux server, **along with the port 5000** (it should look like `HTTP://10.11.32.121:5000`)
 8. Save the hostname
 
-# If you've been following step-by-step
-## Flare is ready 🔥
+## If you've been following step-by-step
+# Flare is ready 🔥
 
 ### Your server must be running ALL services in order to work properly
+#### [Learn how to run all 5 Flare services](https://github.com/tagoWorks/flare/wiki/Starting-Flare)
+<br />
 
 ### Once your services are online, you can finally [implement your license checking in your code](https://github.com/tagoWorks/flare/wiki/Setting-up-API-with-your-code)!
 
