@@ -72,4 +72,4 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
 
 10. Check your webserver IP in a browser to make sure Flare is properly reading and writing to it
 
-11. Now create your [Flask API for Flare](https://github.com/tagoWorks/flare/wiki/Setting-up-API-with-your-code)!
+11. Now create your [Flask API for Flare](https://github.com/tagoWorks/flare/wiki/Creating-an-API-Checkpoint)!
