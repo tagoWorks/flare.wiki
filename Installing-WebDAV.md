@@ -59,7 +59,4 @@
    ```shell
    sudo systemctl restart apache2.service
    ```
-## Access Your Webserver
-1. Open a web browser and enter your server's IP address followed by /accs. (For example, http://10.11.32.121/).
-   * You should see "Your Auth Server Is Up!"
-2. [Port forward the necessary ports](https://github.com/tagoWorks/flare/wiki/Port-Forwarding) to publicly access your Apache webserver
+5. [Port forward the necessary ports](https://github.com/tagoWorks/flare/wiki/Port-Forwarding) to publicly access your Apache webserver
