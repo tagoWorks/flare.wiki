@@ -53,7 +53,7 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
    * onlySendIn: The channel ID's where the bot will be allowed to respond
    * logChannel: The channel ID where the bot will send key activation logs
    * webdavDir: Local WebDAV path, by default it should be `/var/www/accs/`
-   * webdavLink: Your public WebDAV, Cloudflared tunneled link.
+   * webdavLink: Your public WebDAV Cloudflared tunneled link, it should be like `https://auth.yourdomain.com/`
 
 6. CD into the `assets` directory and in run the python file in sudo in order to generate your `identifiers.txt` file and clone the repo
    * These keys are backed up as they should not ever be regenerated, if you publish your projects and use this key and later on change it you will not be able to validate any keys.
