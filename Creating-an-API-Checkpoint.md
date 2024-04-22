@@ -8,7 +8,7 @@
    ```
 2. Start the environment
    ```shell
-   source /env/bin/activate
+   source env/bin/activate
    ```
 3. Install the necessary modules if they aren't already included
    ```shell
