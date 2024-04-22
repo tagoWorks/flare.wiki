@@ -16,12 +16,12 @@
    ```
 
 ## Tunnel API through Cloudflare
-1. Head back to Cloudflare Zerotrust dashboard
+1. Head back to Cloudflare Zero Trust dashboard
 2. Select "Networks" then "Tunnels"
 3. Click on the menu for the tunnel you have active (assuming your running the API on the same server)
 4. Configure, then select the "Public Hostname" tab
 5. Add a public host name
-6. Choose a name for subdomain and select your domain
+6. Choose a name for the subdomain and select your domain
 7. Select HTTP type and the internal server IP for your Ubuntu/Linux server, **along with the port 5000** (it should look like `HTTP://10.11.32.121:5000`)
 8. Save the hostname
 
