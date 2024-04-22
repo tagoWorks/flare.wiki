@@ -22,7 +22,7 @@ Any member of you discord server by default will be set to a 30 day cooldown in 
 As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that are registered to a key
 * /removecooldown USERID
 * /remove ACCOUNT-NAME
-* /keyadd KEY
+* /keyadd KEY LOCK-TYPE
 
 ## Prepare Flare on Ubuntu/Linux
 
