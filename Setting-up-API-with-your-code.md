@@ -10,8 +10,8 @@ This code is for your program that you will be distributing.
    ```py
    private_key = "private key from identifiers.txt"
    publicserverkey = "public key from identifiers.txt"
-   requests.post('https://api.yourdomain.com/privatekey', data={'privatekey': private_key})
-   requests.post('https://api.yourdomain.com/publickey', data={'link': publicserverkey})
+   requests.post('https://api.yourdomain.com/privatekey', data={'key': private_key})
+   requests.post('https://api.yourdomain.com/publickey', data={'key': publicserverkey})
    ```
 2. Create a way to input activation key, username, and login
    ```py
