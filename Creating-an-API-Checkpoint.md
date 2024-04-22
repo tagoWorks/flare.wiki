@@ -14,10 +14,6 @@
    ```shell
    sudo pip install -r requirements.txt
    ```
-4. Run the API
-   ```shell
-   sudo python3 apiauth.py
-   ```
 
 ## Tunnel API through Cloudflare
 1. Head back to Cloudflare Zerotrust dashboard
