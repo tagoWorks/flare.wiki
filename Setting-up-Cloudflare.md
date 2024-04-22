@@ -44,24 +44,10 @@
 4. Name your tunnel and choose the free plan
 5. Proceed through the setup steps, including validating your email address and configuring payment information (the plan is free, payment is for verification)
 6. Select the Docker installation
-7. Copy the connector command:
+7. Copy the connector command and then create a shell script file to run it when needed:
    ```shell
-   docker run cloudflare/cloudflared:latest tunnel --no-autoupdate run --token blahblahblah
+   echo 'docker run -d cloudflare/cloudflared:latest tunnel --no-autoupdate run --token blahblahblah &' | sudo tee Cloudflare.sh
    ```
-8. In your server, create a new run file
-   ```shell
-   sudo nano run.sh
-   ```
-9. Paste the command, and add the background flag after run then save
-   ```shell
-   docker run -d cloudflare/cloudflared:latest tunnel --no-autoupdate run --token blahblahblah
-   ```
-
-10. Now you can run the shell command whenever you need to!
-    ```shell
-    sudo shell run.sh
-    ```
-
 # Route Service through the Tunnel
 1. After the tunnel is set up, click on next
 2. Specify the subdomain, and choose your domain
