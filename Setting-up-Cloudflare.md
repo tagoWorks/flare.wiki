@@ -67,4 +67,4 @@
 2. Specify the subdomain, and choose your domain
 3. Select HTTP type and url will be the IP address of the WebDAV Ubuntu/Linux server and port (it should look like `HTTP://10.11.32.121:80`).
 4. Save the hostname
-5. Now it's time to finally start [setting up Flare on your Ubuntu/Linux server](https://github.com/tagoWorks/flare/wiki/Creating-an-API-Checkpoint)!
+5. Now it's time to finally start [setting up Flare on your Ubuntu/Linux server](https://github.com/tagoWorks/flare/wiki/Install-&-Configure-Flare-on-Ubuntu-or-Linux)!
