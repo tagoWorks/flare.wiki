@@ -4,7 +4,8 @@
 
 ## Adding HWID Locking to Client Side Code
 
-### Create a gethwid method like below
+### Create a gethwid or get ip method like below
+#### Get system MAC and convert it to UUID
    ```py
    import subprocess, uuid
    def gethwid():
@@ -14,15 +15,7 @@
        hwid = str(hwid)
        return hwid
    ```
-
-### Change your validate request post to use V2
-   ```py
-   response = requests.post('https://api.yourdomain.com/validate-v2', data={'username': login, 'password': password, 'type': 'HWID', 'uniqueidentifier': gethwid()})
-   ```
-
-## Adding IP Address Locking to Client Side Code
-
-### Create a getip method like below
+#### Get system IP from Ipify
    ```py
    import requests
    def getip():
@@ -34,7 +27,8 @@
 
 ### Change your validate request post to use V2
    ```py
-   response = requests.post('https://api.yourdomain.com/validate-v2', data={'username': login, 'password': password, 'type': 'IP', 'uniqueidentifier': getip()})
+   response = requests.post('https://api.yourdomain.com/validate-v2', data={'username': login, 'password': password, 'uniqueidentifier': gethwid()})
    ```
+#### **Or if your using getip change 'uniqueidentifier': getip()**
 
 These will still return `VALID` or `INVALID` for you to use in your code, but it also adds `USED_ON_OTHER_DEVICE` or `USED_AT_DIFF_IP` to indicate when a key has been activated on a different machine ID or IP.
