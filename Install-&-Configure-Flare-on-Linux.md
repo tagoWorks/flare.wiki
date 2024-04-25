@@ -1,4 +1,4 @@
-# How to completely setup Flare on Ubuntu/Linux
+# How to completely setup Flare on Linux
 > This guide will go through the necessities for Flare to work like a Discord bot, identifiers, and a watcher that needs to be running all the time. The watcher keeps your webserver updated with encrypted data for AKoDAuth to read.
 
 ## Create a Discord Bot
@@ -24,7 +24,7 @@ As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that
 * /remove ACCOUNT-NAME
 * /keyadd KEY LOCK-TYPE
 
-## Prepare Flare on Ubuntu/Linux
+## Prepare Flare on Linux
 
 1. Clone the repo:
    ```sh
