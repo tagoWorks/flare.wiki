@@ -43,7 +43,7 @@
 ## Create Cloudflare Tunnel
 1. Navigate to the Cloudflare dashboard and access the Zero Trust section
 2. Select "Networks" and then "Tunnels"
-3. Click "Add a tunnel" and choose Cloudflared
+3. Click "Create a tunnel" and choose Cloudflared then next
 4. Name your tunnel and choose the free plan
 5. Proceed through the setup steps, including validating your email address and configuring payment information (the plan is free, payment is for verification)
 6. Select the Docker installation
