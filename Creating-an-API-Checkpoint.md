@@ -2,17 +2,17 @@
 > Flare and AKoD now use an API instead of pip package for security, and flexibility. Flask API is a type of web API and is designed to make it easy and quick to start building web applications. This API will be used to send a check requests to your auth servers, which should be local, and then return a valid or invalid text.
 
 ## Setting up a virtual environment in Ubuntu/Linux
-1. In the main directory, CD into the "api" folder
+1. In the main directory, start the environment
    ```shell
-   cd ./api
+   source api/env/bin/activate
    ```
-2. Start the environment
-   ```shell
-   source env/bin/activate
-   ```
-3. Install the necessary modules if they aren't already included
+2. Install the necessary modules if they aren't already included
    ```shell
    sudo pip install -r requirements.txt
+   ```
+3. Leave the API virtual environment
+   ```shell
+   deactivate
    ```
 
 ## Tunnel API through Cloudflare
