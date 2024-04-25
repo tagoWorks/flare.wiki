@@ -18,7 +18,7 @@
 2. Enter a name for the rule, such as "Apache Server"
 3. Specify the protocol as "TCP."
 4. Set the external port range to 80 (HTTP uses TCP port 80 by default).
-5. Enter the internal IP address of your Ubuntu/Linux.
+5. Enter the internal IP address of your Linux server.
 6. Set the internal port to 80.
 7. Save the changes.
 
@@ -27,7 +27,7 @@
 2. Enter a name for the rule, such as "API"
 3. Specify the protocol as "TCP."
 4. Set the external port range to 5000 (HTTP uses TCP port 80 by default).
-5. Enter the internal IP address of your Ubuntu/Linux.
+5. Enter the internal IP address of your Linux server.
 6. Set the internal port to 5000.
 7. Save the changes.
 
