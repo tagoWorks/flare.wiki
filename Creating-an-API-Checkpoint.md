@@ -1,7 +1,7 @@
-# **How to create your own Flask API on Ubuntu/Linux**
+# **How to setup the Flare Flask API**
 > Flare and AKoD now use an API instead of pip package for security, and flexibility. Flask API is a type of web API and is designed to make it easy and quick to start building web applications. This API will be used to send a check requests to your auth servers, which should be local, and then return a valid or invalid text.
 
-## Setting up a virtual environment in Ubuntu/Linux
+## Setting up a virtual environment
 1. In the main directory, start the environment
    ```shell
    source api/env/bin/activate
@@ -22,7 +22,7 @@
 4. Configure, then select the "Public Hostname" tab
 5. Add a public host name
 6. Choose a name for the subdomain and select your domain
-7. Select HTTP type and the internal server IP for your Ubuntu/Linux server, **along with the port 5000** (it should look like `HTTP://10.11.32.121:5000`)
+7. Select HTTP type and the internal server IP for your Linux server, **along with the port 5000** (it should look like `HTTP://10.11.32.121:5000`)
 8. Save the hostname
 
 ## If you've been following step-by-step
