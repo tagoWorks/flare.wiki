@@ -20,7 +20,7 @@ Any member of you discord server by default will be set to a 30 day cooldown in 
 
 ### Owner usage
 ### Make sure to change the APP settings in your discord server to restrict these commands!
-As the owner, you can remove users cooldowns, add keys, and REMOVE accounts that are registered to a key
+As the owner, you can remove users cooldowns, add keys, and remove accounts that are registered to a key
 * /removecooldown USERID
 * /remove ACCOUNT-NAME
 * /keyadd KEY LOCK-TYPE
