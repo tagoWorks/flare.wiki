@@ -1,8 +1,8 @@
-# **How to Install and Setup WebDAV on Ubuntu for Data Sharing Website**
+# **How to Install and Setup WebDAV on Linux for Flare**
 
-> WebDAV (Web Distributed Authoring and Versioning) is an extension of the HTTP protocol that allows users to collaborate and manage files on a remote server. In this guide, you will learn how to install and set up WebDAV on an Ubuntu operating system to create a data sharing website in order to use Flare, instead of using GitHub and Netlify.
+> WebDAV (Web Distributed Authoring and Versioning) is an extension of the HTTP protocol that allows users to collaborate and manage files on a remote server. In this guide, you will learn how to install and set up WebDAV on Linux to create a data sharing website in order to use Flare, instead of using GitHub and Netlify.
 
-## Update and Upgrade Ubuntu
+## Update and Upgrade Packages
 1. Open the terminal.
 2. Update the package list and upgrade the installed packages:
    ```shell
