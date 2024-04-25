@@ -4,7 +4,7 @@
 
 ## Adding HWID Locking to Client Side Code
 
-### Create a gethwid or get ip method like below
+### Create a gethwid() or getip() like below
 #### Get system MAC and convert it to UUID
    ```py
    import subprocess, uuid
