@@ -1,16 +1,16 @@
-# How to Setup and Use the [Flare Web Application](https://github.com/t-a-g-o/flare-webapp)
-> This new web app I'm going to be trying to work on should help improves the ease of use when setting up and using Flare on Linux systems. It includes things like key counters, account counters, log reports, and more! Read this page to learn how to set it up and what uses are on it so far
+# How to Setup and Use the [Flare Web Dashboard](https://github.com/t-a-g-o/flare-dashboard)
+> This new web dashboard/app I'm going to be trying to work on should help improves the ease of use when setting up and using Flare on Linux systems. It includes things like key counters, account counters, log reports, and more! Read this page to learn how to set it up and what uses are on it so far
 
 ## Getting the web app
 1. CD to the Flare main directory
 2. Create a new directory:
    ```shell
-   sudo mkdir webapp
+   sudo mkdir webdash
    ```
-3. CD into the new webapp directory
+3. CD into the new webdash directory
 4. Clone the repository:
    ```shell
-   sudo git clone https://github.com/t-a-g-o/flare-webapp .
+   sudo git clone https://github.com/t-a-g-o/flare-dashboard .
    ```
 5. Create a python virtual environment:
    ```shell
