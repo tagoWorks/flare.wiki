@@ -1,4 +1,4 @@
-# **How to setup the Flare Flask API**
+# **How to Setup the Flare Flask API**
 > Flare and AKoD now use an API instead of pip package for security, and flexibility. Flask API is a type of web API and is designed to make it easy and quick to start building web applications. This API will be used to send a check requests to your auth servers, which should be local, and then return a valid or invalid text.
 
 ## Setting up a virtual environment
