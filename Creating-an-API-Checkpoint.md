@@ -8,7 +8,7 @@
    ```
 2. Install the necessary modules if they aren't already included
    ```shell
-   sudo pip install -r requirements.txt
+   sudo pip3 install -r requirements.txt
    ```
 3. Leave the API virtual environment
    ```shell
