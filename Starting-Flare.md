@@ -42,7 +42,7 @@
    ```
 4. Run the API python script
    ```shell
-   sudo python3 apiauth.py
+   sudo python3 api.py
    ```
 ## For terminal based Linux systems
 
