@@ -1,7 +1,7 @@
 # How to Setup and Use the [Flare Web Dashboard](https://github.com/t-a-g-o/flare-dashboard)
 > This new web dashboard/app I'm going to be trying to work on should help improves the ease of use when setting up and using Flare on Linux systems. It includes things like key counters, account counters, log reports, and more! Read this page to learn how to set it up and what uses are on it so far
 
-## Getting the web app
+## Getting the web dashboard files
 1. CD to the Flare main directory
 2. Create a new directory:
    ```shell
@@ -25,7 +25,7 @@
    pip3 install -r requirements.txt
    ```
 
-## Start the web app
+## Start the dashboard
 1. If you haven't already, activate the environment:
    ```shell
    source env/bin/activate
@@ -34,7 +34,7 @@
    ```shell
    sudo python3 app.py
    ```
-## Using the Flare web app
+## Using the Dashboard
 ### The Dashboard
 **Keys Activated** are the number of accounts that have redeemed an activation key
 
