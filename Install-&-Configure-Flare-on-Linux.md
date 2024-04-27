@@ -46,7 +46,9 @@ As the owner, you can remove users cooldowns, add keys, and remove accounts that
    ```sh
    npm install
    ```
-   
+
+### Install the [web dashboard](https://github.com/t-a-g-o/flare-dashboard) to input these values way easier, and to get your private/public identifiers
+
 5. Open the `config.json` file with sudo nano, and input all the values
    * token: Your discord bot token
    * ownerID: The owner's user ID (will be allowed to add custom keys, remove cooldowns, and delete validated accounts)
