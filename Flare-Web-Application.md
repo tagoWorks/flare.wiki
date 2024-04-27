@@ -1,4 +1,4 @@
-# How to Setup and Use the Flare Web App
+# How to Setup and Use the [Flare Web Application](https://github.com/t-a-g-o/flare-webapp)
 > This new web app I'm going to be trying to work on should help improves the ease of use when setting up and using Flare on Linux systems. It includes things like key counters, account counters, log reports, and more! Read this page to learn how to set it up and what uses are on it so far
 
 ## Getting the web app
