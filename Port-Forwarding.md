@@ -1,4 +1,4 @@
-# **How to port forward for Flare**
+# **How to Port Forward for Flare**
 
 > Port forwarding is a technique used to allow external devices to access services hosted on a private network. If you're running an Apache server on your network and want to make it accessible from the internet, you'll need to set up port forwarding for port 80 and 5000, which is the default port for HTTP traffic, and the flask API. This guide will walk you through the steps required to configure port forwarding for port 80 and 5000 on your network router, allowing incoming HTTP requests to reach your Apache server.
 
