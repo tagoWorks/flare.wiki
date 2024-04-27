@@ -1,4 +1,4 @@
-# How to buy a Domain with Namecheap
+# How to Buy a Domain with Namecheap
 
 > Flare requires you to have a registered domain in order to tunnel your server through Cloudflare. This is done to secure your IP, and server by routing all your traffic first through Cloudflare. If you want to be completely free, AKoD is the right choice for you but if you own a website, and want to be a more secure and faster service use Flare.
 
