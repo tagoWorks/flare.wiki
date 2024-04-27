@@ -49,4 +49,4 @@
 **Service Logging** shows the most recent logged activates from any of the services running
 
 ### The Config
-The config button on the side bar takes you to a page where you can modify the `config.json` file. **Make sure to input all field**s before hitting "Save File" as it will save each input (as of v0.1) whether is blank or not
+The config button on the side bar takes you to a page where you can modify the `config.json` file. **Make sure to input all fields** before hitting "Save File" as it will save each input (as of v0.1) whether is blank or not
