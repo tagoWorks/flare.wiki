@@ -1,4 +1,4 @@
-# How to implement AKoDAuth API into your code
+# How to Implement AKoDAuth API* Into Your Code
 
 > The AKoDAuth Flask API is a tool for secure user authentication and access control. With customizable database settings, it gives flexibility in deployment across various platforms. Through encryption and decryption functionalities, it securely manages activation keys, private keys, and public keys. The API includes node locking capabilities, restricting access to authorized devices. By cross-referencing hardware IDs, it ensures that user accounts are not used on different devices.
 
@@ -29,3 +29,5 @@ This code is for your program that you will be distributing.
      print("Hello, World!")
     ```
 5. **OPTIONAL** In order to hide your private key and licensing website link, I recommend you obfuscate your code with a python obfuscator. [Hyperion](https://github.com/billythegoat356/Hyperion) is very advanced. Additionally, if you create an executable from your python code it will be difficult to decompile.
+
+#### *NOTE: The AKoDAuth API provided is heavily modified to work with Linux and Flare
