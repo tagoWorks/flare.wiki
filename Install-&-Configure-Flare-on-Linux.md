@@ -1,4 +1,4 @@
-# How to completely setup Flare on Linux
+# How to Completely Setup Flare on Linux
 > This guide will go through the necessities for Flare to work like a Discord bot, identifiers, and a watcher that needs to be running all the time. The watcher keeps your webserver updated with encrypted data for AKoDAuth to read.
 
 ## Create a Discord Bot
