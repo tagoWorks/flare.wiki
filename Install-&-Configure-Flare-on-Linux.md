@@ -39,7 +39,7 @@ As the owner, you can remove users cooldowns, add keys, and remove accounts that
 
 3. Download required python modules:
    ```sh
-   pip install -r requirements.txt
+   pip3 install -r requirements.txt
    ```
 
 4. Download the required node modules:
@@ -59,7 +59,7 @@ As the owner, you can remove users cooldowns, add keys, and remove accounts that
 6. CD into the `assets` directory and in run the python file in sudo in order to generate your `identifiers.txt` file and clone the repo
    * These keys are backed up as they should not ever be regenerated, if you publish your projects and use this key and later on change it you will not be able to validate any keys.
    ```shell
-   sudo python watcher.py
+   sudo python3 watcher.py
    ```
 7. View and save your keys somewhere:
    ```sh
