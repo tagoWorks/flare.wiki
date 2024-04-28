@@ -14,7 +14,7 @@
    ```
 3. Initialize the API
    ```py
-   api = APIv2(
+   api = API(
        apilink="server api link",  
        private_key="private key from identifiers.txt", 
        public_key="public key from identifiers.txt"
