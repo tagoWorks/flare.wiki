@@ -10,7 +10,7 @@
    ```
 2. Import the API from the helper
    ```py
-   from flare-helper import API
+   from flare import API
    ```
 3. Initialize the API
    ```py
