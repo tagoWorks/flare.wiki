@@ -2,7 +2,43 @@
 
 > Your HWID (Hardware ID) is a unique identifier generated from specific hardware components of your computer system, such as the motherboard, hard drive, CPU, etc. Node locking is a licensing mechanism where software ties its license to a specific HWID or set of hardware identifiers. This ensures that the software can only be used on authorized systems with matching hardware identifiers, meaning it will only be **locked to one computer**.
 
-## Adding HWID Locking to Client Side Code
+## Using Flare Helper to Validate with HWID
+1. Install the [Flare Helper](https://github.com/t-a-g-o/flare-helper) python package
+   ```shell
+   pip install flare_helper
+   ```
+2. Import the APIv2 and helper
+   ```py
+   from flare_helper import APIv2, Helper
+   ```
+3. Initialize the API and helper
+   ```py
+   helper = Helper()
+   api = APIv2(
+       apilink="server api link",  
+       private_key="private key from identifiers.txt", 
+       public_key="public key from identifiers.txt"
+   )
+   api.setprivate()
+   api.setpublic()
+   ```
+4. By default, you can choose between HWID and IP locks. To specify in your code use helper.get_hwid() or helper.get_ip()
+5. Validate a user
+   ```py
+   id = helper.get_hwid()
+   api.auth(
+       uniqueidentifier= id,
+       activation_key=" ",
+       login=" ", 
+       password=" "
+   )
+   response = api.validate()
+   if response.text == 'VALID':
+       print("Hello, World!")
+
+These will still return `VALID` or `INVALID` for you to use in your code, but it also adds `USED_ON_OTHER_DEVICE` or `USED_AT_DIFF_IP` to indicate when a key has been activated on a different machine ID or IP.
+
+## Adding HWID Locking to Client Side Code _with requests_
 
 ### Create a gethwid() or getip() like below
 #### Get system MAC and convert it to UUID
@@ -29,6 +65,3 @@
    ```py
    response = requests.post('https://api.yourdomain.com/validate-v2', data={'username': login, 'password': password, 'uniqueidentifier': gethwid()})
    ```
-#### **Or if your using getip change 'uniqueidentifier': getip()**
-
-These will still return `VALID` or `INVALID` for you to use in your code, but it also adds `USED_ON_OTHER_DEVICE` or `USED_AT_DIFF_IP` to indicate when a key has been activated on a different machine ID or IP.
