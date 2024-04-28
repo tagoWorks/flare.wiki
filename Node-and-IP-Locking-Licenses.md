@@ -9,7 +9,7 @@
    ```
 2. Import the APIv2 and helper
    ```py
-   from flare-helper import APIv2, Helper
+   from flare import APIv2, Helper
    ```
 3. Initialize the API and helper
    ```py
