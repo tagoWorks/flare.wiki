@@ -5,11 +5,11 @@
 ## Using Flare Helper to Validate with HWID
 1. Install the [Flare Helper](https://github.com/t-a-g-o/flare-helper) python package
    ```shell
-   pip install flare_helper
+   pip install flare-helper
    ```
 2. Import the APIv2 and helper
    ```py
-   from flare_helper import APIv2, Helper
+   from flare-helper import APIv2, Helper
    ```
 3. Initialize the API and helper
    ```py
