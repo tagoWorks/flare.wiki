@@ -6,11 +6,11 @@
 ## Implement Flare Helper
 1. Install the [Flare Helper](https://github.com/t-a-g-o/flare-helper) python package
    ```shell
-   pip install flare_helper
+   pip install flare-helper
    ```
 2. Import the API from the helper
    ```py
-   from flare_helper import API
+   from flare-helper import API
    ```
 3. Initialize the API
    ```py
