@@ -20,8 +20,7 @@ This code is for your program that you will be distributing.
    password = input("Enter password: ")
 3. Create a post request to your API to check for the account credentials ([HWID/Node Locking](https://github.com/tagoWorks/flare/wiki/Node-and-IP-Locking-Licenses))
    ```py
-   requests.post('https://api.yourdomain.com/setactivationkey', data={'key': activationkey})
-   response = requests.post('https://api.yourdomain.com/validate', data={'username': username, 'password': password})
+   response = requests.post('https://api.yourdomain.com/validate', data={'username': username, 'password': password, 'key': activationkey})
    ```
 4. If the response is "VALID", start your code!
    ```py
