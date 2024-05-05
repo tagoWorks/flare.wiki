@@ -33,31 +33,6 @@
    if response.text == 'VALID':
        print("Hello, World!")
 
-## Implement AKoDAuth into your code _old fashion way_
-For now AKoDAuth can only be used for Python scripts. If you want to contribute and attempt to expand please feel free.
-This code is for your program that you will be distributing.
-
-1. Set and post your private and public key
-   ```py
-   private_key = "private key from identifiers.txt"
-   publicserverkey = "public key from identifiers.txt"
-   requests.post('https://api.yourdomain.com/privatekey', data={'key': private_key})
-   requests.post('https://api.yourdomain.com/publickey', data={'key': publicserverkey})
-   ```
-2. Create a way to input activation key, username, and login
-   ```py
-   activationkey = input ("Enter activation key: ")
-   username = input("Enter username: ")
-   password = input("Enter password: ")
-3. Create a post request to your API to check for the account credentials
-   ```py
-   response = requests.post('https://api.yourdomain.com/validate', data={'username': username, 'password': password, 'key': activationkey})
-   ```
-4. If the response is "VALID", start your code!
-   ```py
-   if response.text == "VALID":
-     print("Hello, World!")
-    ```
-5. **OPTIONAL** In order to hide your private key and licensing website link, I recommend you obfuscate your code with a python obfuscator. [Hyperion](https://github.com/billythegoat356/Hyperion) is very advanced. Additionally, if you create an executable from your python code it will be difficult to decompile.
+**OPTIONAL** In order to hide your private key and licensing website link, I recommend you obfuscate your code with a python obfuscator. [Hyperion](https://github.com/billythegoat356/Hyperion) is very advanced. Additionally, if you create an executable from your python code it will be difficult to decompile.
 
 #### *NOTE: The AKoDAuth API provided is heavily modified to work with Linux and Flare
