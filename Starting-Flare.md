@@ -35,10 +35,10 @@
 
 ### Flask API
 1. Open a new, seperate terminal 
-2. CD into the Flare directory
+2. CD into the Flare directory, then into the 'api' directory
 3. Start the environment
    ```shell
-   source api/env/bin/activate
+   source env/bin/activate
    ```
 4. Run the API python script
    ```shell
