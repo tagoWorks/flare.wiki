@@ -2,9 +2,13 @@
 > Flare and AKoD now use an API instead of pip package for security, and flexibility. Flask API is a type of web API and is designed to make it easy and quick to start building web applications. This API will be used to send a check requests to your auth servers, which should be local, and then return a valid or invalid text.
 
 ## Setting up a virtual environment
-1. In the main directory, start the environment
+1. In the Flare directory, cd into the 'api' folder
    ```shell
-   source api/env/bin/activate
+   cd ./api
+   ```
+2. Activate the environment
+   ```shell
+   source env/bin/activate
    ```
 2. Install the necessary modules if they aren't already included
    ```shell
