@@ -14,15 +14,15 @@
 
 ## Download and Install Docker
 1. Add Docker's official GPG key:
+   ### Replace "ubuntu" with your Linux distribution. For example, for Debian, it's debian.
    ```shell
    curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
    ```
-   ### Replace "ubuntu" with your Linux distribution. For example, for Debian, it's debian.
 2. Add the Docker repository to your APT sources:
+   ### Replace "ubuntu" with your Linux distribution. For example, for Debian, it's debian.
    ```shell
    sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu $(lsb_release -cs) stable"
    ```
-   ### Replace "ubuntu" with your Linux distribution. For example, for Debian, it's debian.
 3. Update the index, and install Docker CE
    ```shell
    sudo apt update
