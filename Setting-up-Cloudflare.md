@@ -11,7 +11,7 @@
    ```shell
    sudo apt install -y apt-transport-https ca-certificates curl software-properties-common
    ```
-   ### Replace ubn with your Linux distribution. For example, for Ubuntu, it's ubuntu, and for Debian, it's debian.
+
 ## Download and Install Docker
 1. Add Docker's official GPG key:
    ```shell
